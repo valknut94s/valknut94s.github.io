@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valknut94 — PCDRed para VirtualDJ</title>
+<meta name="description" content="Descarga PCDRed R42, el skin de Valknut94 inspirado en PCDJ Red 5.3. Dos decks, ocho páginas de pads y un mixer clásico para VirtualDJ.">
+<meta property="og:title" content="PCDRed · Valknut94">
+<meta property="og:image" content="cover.png">
+<meta property="og:description" content="Vuelve a mezclar en rojo. El clásico de dos decks, ahora en VirtualDJ.">
+<meta name="theme-color" content="#080809">
+<link rel="icon" href="v.svg"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body id="inicio">
+<header><div class="wrap bar">
+<a class="brand" href="#inicio"><img src="v.svg" width="42" height="38" alt="">VALKNUT<span>94</span></a>
+<nav><a href="#skins">Skins</a><a href="#instalar">Instalación</a><a href="#versiones">Versiones</a></nav>
+<button class="share" id="share"><svg viewBox="0 0 24 24"><path d="M9 8l5-5 5 5M14 3v11M8 6H4v15h16v-8"/></svg>Compartir</button>
+</div></header>
+<main>
+<section class="hero">
+<img class="studio" src="studio.png" alt="Recreación de PCDRed como consola de metal rojo junto a un vinilo" fetchpriority="high">
+<div class="wrap"><div class="copy">
+<div class="kicker"><i></i> SKIN PARA VIRTUALDJ</div>
+<h1>PCD<span>Red</span></h1>
+<h2>Vuelve a mezclar en rojo.</h2>
+<p>El diseño clásico de PCDJ Red 5.3, con stems, efectos y ocho páginas de pads por deck. Creado por <strong>Valknut94</strong>.</p>
+<div class="actions"><a class="cta" id="download" href="PCDRed-R42.zip" download><svg viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Descargar gratis</a>
+<button class="ghost preview"><svg viewBox="0 0 24 24"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>Vista previa</button></div>
+<div class="meta">R42 <b>·</b> ZIP de 2,69 MB <b>·</b> Windows <span id="count"></span></div>
+</div></div></section>
+<div class="strip"><div class="wrap specs">
+<div><em>02</em> Decks</div><div><em>08</em> Páginas de pads</div><div><em>20</em> Memorias por deck</div><div><em>800 × 1032</em> Resolución</div></div></div>
+<section class="wrap block" id="skins">
+<div class="kicker"><i></i> COLECCIÓN DE SKINS</div><h2>Dentro de PCDRed</h2>
+<div class="columns"><button class="screen preview"><img src="interfaz.png" alt="Ver la interfaz completa del skin PCDRed"><span>Ampliar interfaz ↗</span></button>
+<div id="features">
+<details open><summary>01　Hotcues y loops</summary><p>En CLASSIC, la fila superior guarda diez puntos de entrada. En la inferior tienes diez bancos de loops. El avance del loop se ve en la misma barra de la canción.</p></details>
+<details><summary>02　Stems y sampler</summary><p>Haz doble clic en PLAYER A o B para elegir la página de ese deck. Prueba STEMS para aislar partes del tema o SAMPLER para disparar sonidos de tu banco.</p></details>
+<details><summary>03　Mixer avanzado</summary><p>Haz clic derecho en main para abrir el ecualizador, los filtros, los efectos y los controles de grabación. Pulsa main para volver a la vista clásica.</p></details>
+<details><summary>04　Teclado y controladora</summary><p>Los controles asignados a pads dinámicos siguen la página activa. Los botones mapeados directamente a Hot Cue mantienen esa función. El ZIP no incluye mappers.</p></details>
+</div></div>
+<div class="sub"><span>Próximos skins de Valknut94</span><a id="news" href="cover.png" target="_blank" rel="noopener">Ver portada ↗</a></div>
+</section>
+<section class="band" id="instalar"><div class="wrap block">
+<div class="kicker"><i></i> INSTALACIÓN EN WINDOWS</div><h2>Del ZIP a la cabina</h2>
+<div class="steps"><article><em>01</em><h3>Descarga el skin</h3><p>Guarda PCDRed-R42.zip sin descomprimirlo. Si ya tienes otra edición, conserva una copia fuera de la carpeta Skins.</p></article>
+<article><em>02</em><h3>Copia el archivo</h3><p>Coloca el ZIP en la carpeta Skins de VirtualDJ. En Windows puedes abrir esta ruta desde el Explorador.</p><code>%LOCALAPPDATA%\VirtualDJ\Skins</code></article>
+<article><em>03</em><h3>Elige PCDRed</h3><p>Abre VirtualDJ y entra en Configuración → Interfaz. Busca PCDJ Red 5.3 y selecciónalo. Haz clic derecho en PCDJ para ajustar la ventana.</p></article></div>
+<details><summary>Comprobar la integridad del ZIP</summary><p>En PowerShell, abre la carpeta de descargas y ejecuta <code>Get-FileHash .\PCDRed-R42.zip</code>. Compara el resultado con este SHA-256.</p><code>6365445FCD1F899616836C89E69B0F4455C4FBDE3201FC2A7E716BCB60EE66DB</code></details>
+</div></section>
+<section class="wrap block" id="versiones"><div class="kicker"><i></i> HISTORIAL</div><h2>Versiones</h2>
+<dl><dt>R42 <small>ACTUAL</small></dt><dd>Ayudas descriptivas en los controles y nueva portada horizontal.</dd>
+<dt>R41</dt><dd>Iluminación de pads y créditos de autor.</dd>
+<dt>R40</dt><dd>Sincronización de las páginas de pads con VirtualDJ.</dd>
+<dt>R39</dt><dd>Ocho páginas por deck, mixer avanzado y controles de micrófono y grabación.</dd></dl>
+</section>
+</main>
+<footer><div class="wrap"><div class="sub"><strong>© 2026 Valknut94</strong><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Seguir a Valknut94 en Facebook ↗</a><a href="#inicio">Volver arriba ↑</a></div>
+<p>Proyecto independiente para VirtualDJ. PCDJ y VirtualDJ pertenecen a sus respectivos titulares. Todos los derechos reservados sobre el trabajo original de Valknut94.</p>
+<details><summary>Privacidad y estadísticas</summary><p>El contador muestra las descargas del ZIP registradas en GitHub Releases. Las copias directas o compartidas fuera de Releases no se incluyen. El skin no envía datos de uso a esta web. GitHub aloja el sitio y procesa las solicitudes de acceso.</p><p id="geo" hidden></p></details></div></footer>
+<dialog id="view" aria-label="Vista previa de PCDRed"><div class="bar"><button id="toggle">Ver portada</button><button class="close">Cerrar ×</button></div><img id="shot" src="interfaz.png" alt="PCDRed de Valknut94"></dialog>
+<dialog id="social" aria-label="Compartir"><div class="bar"><h3>Compartir PCDRed</h3><button class="close">Cerrar ×</button></div><p id="local" hidden>Los enlaces para compartir se activarán en GitHub Pages.</p><div class="actions" id="net"><a target="_blank" rel="noopener" id="fb">Facebook ↗</a><a target="_blank" rel="noopener" id="wa">WhatsApp ↗</a><button id="copy">Copiar enlace</button></div><a href="cover.png" download>Descargar portada ↓</a></dialog>
+</body></html>
