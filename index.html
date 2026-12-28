@@ -11,15 +11,45 @@ h1,h2,h3{font-weight:700;letter-spacing:-.05em;line-height:1.05;margin:16px 0}h1
 @media(max-width:900px){#inicio{background-size:100%,62%}#inicio p{font-size:16px}h1{font-size:49px}.body{padding:18px}.cards{gap:15px}}
 @media(max-width:740px){#inicio{background:linear-gradient(0deg,#111114 0%,#111114 48%,transparent 65%),url(estudio.jpg) center top/100% auto no-repeat,#09090b;padding:54vw 6% 28px}#inicio p{max-width:none}#skins{padding-top:42px}.cards{grid-template-columns:1fr}.brand{font-size:16px}.brand img{width:28px;margin-right:6px}nav{gap:12px;font-size:14px}.filters button{padding:8px 12px}.bar{gap:6px}.bar strong{width:100%}header{gap:8px}h1{font-size:clamp(43px,11vw,70px)}}
 @media(prefers-reduced-motion:reduce){.shot:hover img{transform:none}}
+
+#inicio{background-color:#09090b}
+#inicio p{max-width:420px;width:45%}
+.heroBtns,.links,.cinemaFoot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.heroBtns a,.links a,.cinemaFoot a{font-weight:600;font-size:15px;text-decoration:none}
+.heroBtns a:hover,.links a:hover,.cinemaFoot a:hover{color:#ff6678}
+.heroBtns .action{display:flex;align-items:center;gap:12px;font-size:16px;background:linear-gradient(115deg,#c21632,#a40e23);box-shadow:0 6px 28px #ff163020}
+.heroBtns .action:hover{background:#cf1831}
+.play:before,.heroBtns button:before{content:"";display:inline-block;border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
+.heroBtns span,.play span{font:12px monospace;opacity:.82}
+.links{border-top:1px solid #ffffff19;padding-top:18px;margin-top:auto;gap:16px}
+.links a{margin-left:auto;color:#d6d6df;font-size:14px}
+.play{background:#f6e4c7;color:#1c1712;border-radius:9px;padding:11px 15px;display:flex;gap:10px;align-items:center;font-size:15px;font-weight:650}
+.play:hover{background:#fff4e4}
+article:not([hidden]){display:flex;flex-direction:column}
+.body{flex:1;display:flex;flex-direction:column}
+.body p{margin-bottom:22px}
+.shot{position:relative}
+.shot:after{content:attr(data-time);position:absolute;bottom:12px;right:12px;background:#08080ada;border:1px solid #ffffff30;font:12px monospace;padding:5px 9px;border-radius:6px}
+#cinema{width:min(96%,1280px);background:#101013;padding:0;border-color:#594435;box-shadow:0 22px 100px #0009}
+#cinema.portrait{width:min(96%,550px)}
+#cinema video{width:100%;display:block;background:black;max-height:70dvh}
+#cinema .bar,.cinemaFoot{padding:13px 18px;gap:8px}
+#cinema .bar strong{width:auto;flex:1}
+.cinemaFoot{justify-content:space-between}
+.cinemaFoot a{color:#f6d6a7}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:740px){#inicio p{width:100%}.links{gap:14px}.links a{margin-left:0}.play{padding:10px 12px}.heroBtns{gap:14px}.bar strong{font-size:15px}}
+@media(max-height:520px){#cinema video{max-height:65dvh}#cinema .bar,.cinemaFoot{padding:5px 12px}}
 </style></head>
 <body><header><a class="brand" href="#inicio"><img src="v.svg" alt="">VALKNUT<em>94</em></a><nav><a href="#skins">Colección</a><a href="#contacto">Contacto</a></nav></header>
-<main><section id="inicio"><small>Portafolio &nbsp; / &nbsp; Valknut94</small><h1>Skins para<br>VirtualDJ<em>.</em></h1><p>Del rojo clásico de PCDRed a las cabinas de estudio. Explora cada diseño y encuentra el que se adapta a tu forma de mezclar.</p><a class="action" href="#skins">Ver colección ↓</a></section>
+<main><section id="inicio"><small>Portafolio &nbsp; / &nbsp; Valknut94</small><h1>Skins para<br>VirtualDJ<em>.</em></h1><p>Seis skins para mezclar a tu manera. Llévate Legacy Pro y recibe PCDRed Classic de regalo por un total de <strong style="color:#f6d6a7">USD 5</strong>.</p><div class="heroBtns"><button class="action" id="promo">Ver el 2×1 <span>00:30</span></button><a href="#skins">Ver colección ↓</a></div></section>
 <section id="skins"><div class="tools"><div><small id="count" aria-live="polite"></small><h2>La colección</h2></div>
 <div class="filters" aria-label="Filtrar diseños"><button aria-pressed="true">Todos</button><button aria-pressed="false">Retro</button><button aria-pressed="false">Estudio</button><button aria-pressed="false">En vivo</button></div></div>
-<div class="cards"><article data-kind="Retro"><button class="shot" aria-label="Ampliar Legacy Pro 1.0 Premium"><img src="legacy.webp" alt="Portada de Legacy Pro 1.0 Premium" width="1280" height="720"></button><div class="body"><small>01 &nbsp; / &nbsp; Retro</small><h3>Legacy Pro 1.0 Premium</h3><p>Dos decks y ocho hotcues por lado. Alterna entre el mixer, las ondas y el sampler sin perder de vista la biblioteca.</p><button class="view" aria-label="Ver portada de Legacy Pro 1.0 Premium">Ver portada ↗</button></div></article><article data-kind="Retro"><button class="shot" aria-label="Ampliar PCDRed Classic 5.3"><img src="classic.webp" alt="Portada de PCDRed Classic 5.3" width="1280" height="720"></button><div class="body"><small>02 &nbsp; / &nbsp; Retro</small><h3>PCDRed Classic 5.3</h3><p>Panel rojo, pantallas azules y controles compactos. Una reinterpretación de PCDJ Red 5.3 para mezclar en una ventana de 800 × 1032.</p><button class="view" aria-label="Ver portada de PCDRed Classic 5.3">Ver portada ↗</button></div></article><article data-kind="En vivo"><button class="shot" aria-label="Ampliar djay Pro 6"><img src="djay.webp" alt="Portada de djay Pro 6" width="1280" height="720"></button><div class="body"><small>03 &nbsp; / &nbsp; En vivo</small><h3>djay Pro 6</h3><p>Vistas clara y oscura con ondas a color. Combina loops, saltos de beat y pads durante la sesión.</p><button class="view" aria-label="Ver portada de djay Pro 6">Ver portada ↗</button></div></article><article data-kind="Estudio"><button class="shot" aria-label="Ampliar Valknut Studio"><img src="studio.webp" alt="Portada de Valknut Studio" width="1280" height="720"></button><div class="body"><small>04 &nbsp; / &nbsp; Estudio</small><h3>Valknut Studio</h3><p>Ajusta el zoom, el color de las ondas y la posición de la línea de reproducción para preparar cada entrada.</p><button class="view" aria-label="Ver portada de Valknut Studio">Ver portada ↗</button></div></article><article data-kind="En vivo"><button class="shot" aria-label="Ampliar Rekordbox 7 Lite"><img src="rekord.webp" alt="Portada de Rekordbox 7 Lite" width="1280" height="720"></button><div class="body"><small>05 &nbsp; / &nbsp; En vivo</small><h3>Rekordbox 7 Lite</h3><p>Una interfaz inspirada en Rekordbox con acceso a hotcues, filtros, loops y saltos de beat.</p><button class="view" aria-label="Ver portada de Rekordbox 7 Lite">Ver portada ↗</button></div></article><article data-kind="Estudio"><button class="shot" aria-label="Ampliar Vanced 2.0 Studio"><img src="vanced.webp" alt="Portada de Vanced 2.0 Studio" width="1280" height="720"></button><div class="body"><small>06 &nbsp; / &nbsp; Estudio</small><h3>Vanced 2.0 Studio</h3><p>Organiza los puntos de entrada en una lista y trabaja con stems, samples y filtros desde la misma interfaz.</p><button class="view" aria-label="Ver portada de Vanced 2.0 Studio">Ver portada ↗</button></div></article></div></section>
+<div class="cards"><article data-film="legacy-classic" data-kind="Retro"><button class="shot" data-time="▶ 00:30" aria-label="Reproducir demo de Legacy Pro 1.0 Premium"><img src="legacy.webp" alt="Portada de Legacy Pro 1.0 Premium" width="1280" height="720"></button><div class="body"><small>01 &nbsp; / &nbsp; Retro</small><h3>Legacy Pro 1.0 Premium</h3><p>Dos decks y ocho hotcues por lado. Alterna entre el mixer, las ondas y el sampler sin perder de vista la biblioteca.</p><div class="links"><button class="play" aria-label="Ver demo de Legacy Pro 1.0 Premium">Ver demo</button><button class="view" aria-label="Ver portada de Legacy Pro 1.0 Premium">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article><article data-film="legacy-classic" data-kind="Retro"><button class="shot" data-time="▶ 00:30" aria-label="Reproducir demo de PCDRed Classic 5.3"><img src="classic.webp" alt="Portada de PCDRed Classic 5.3" width="1280" height="720"></button><div class="body"><small>02 &nbsp; / &nbsp; Retro</small><h3>PCDRed Classic 5.3</h3><p>Panel rojo, pantallas azules y controles compactos. Una reinterpretación de PCDJ Red 5.3 para mezclar en una ventana de 800 × 1032.</p><div class="links"><button class="play" aria-label="Ver demo de PCDRed Classic 5.3">Ver demo</button><button class="view" aria-label="Ver portada de PCDRed Classic 5.3">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article><article data-film="djay" data-kind="En vivo"><button class="shot" data-time="▶ 00:22" aria-label="Reproducir demo de djay Pro 6"><img src="djay.webp" alt="Portada de djay Pro 6" width="1280" height="720"></button><div class="body"><small>03 &nbsp; / &nbsp; En vivo</small><h3>djay Pro 6</h3><p>Vistas clara y oscura con ondas a color. Combina loops, saltos de beat y pads durante la sesión.</p><div class="links"><button class="play" aria-label="Ver demo de djay Pro 6">Ver demo</button><button class="view" aria-label="Ver portada de djay Pro 6">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article><article data-film="studio" data-kind="Estudio"><button class="shot" data-time="▶ 00:22" aria-label="Reproducir demo de Valknut Studio"><img src="studio.webp" alt="Portada de Valknut Studio" width="1280" height="720"></button><div class="body"><small>04 &nbsp; / &nbsp; Estudio</small><h3>Valknut Studio</h3><p>Ajusta el zoom, el color de las ondas y la posición de la línea de reproducción para preparar cada entrada.</p><div class="links"><button class="play" aria-label="Ver demo de Valknut Studio">Ver demo</button><button class="view" aria-label="Ver portada de Valknut Studio">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article><article data-film="rekord" data-kind="En vivo"><button class="shot" data-time="▶ 00:22" aria-label="Reproducir demo de Rekordbox 7 Lite"><img src="rekord.webp" alt="Portada de Rekordbox 7 Lite" width="1280" height="720"></button><div class="body"><small>05 &nbsp; / &nbsp; En vivo</small><h3>Rekordbox 7 Lite</h3><p>Una interfaz inspirada en Rekordbox con acceso a hotcues, filtros, loops y saltos de beat.</p><div class="links"><button class="play" aria-label="Ver demo de Rekordbox 7 Lite">Ver demo</button><button class="view" aria-label="Ver portada de Rekordbox 7 Lite">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article><article data-film="vanced" data-kind="Estudio"><button class="shot" data-time="▶ 00:22" aria-label="Reproducir demo de Vanced 2.0 Studio"><img src="vanced.webp" alt="Portada de Vanced 2.0 Studio" width="1280" height="720"></button><div class="body"><small>06 &nbsp; / &nbsp; Estudio</small><h3>Vanced 2.0 Studio</h3><p>Organiza los puntos de entrada en una lista y trabaja con stems, samples y filtros desde la misma interfaz.</p><div class="links"><button class="play" aria-label="Ver demo de Vanced 2.0 Studio">Ver demo</button><button class="view" aria-label="Ver portada de Vanced 2.0 Studio">Ver portada ↗</button><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar ↗</a></div></div></article></div></section>
 <section id="contacto" class="line"><div><small>Contacto</small><h2>Hablemos de tu cabina</h2><p>Para consultas o sugerencias, indica el skin y tu versión de VirtualDJ.</p></div><a class="action" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/profile.php?id=61596596374571">Valknut94 en Facebook ↗</a></section></main>
 <footer><div>© 2026 Valknut94 · Diseños independientes para VirtualDJ. Las marcas pertenecen a sus titulares.</div><a href="#inicio">Volver arriba ↑</a></footer>
 <dialog aria-labelledby="titulo"><div class="bar"><strong id="titulo" aria-live="polite"></strong><button id="prev">← Anterior</button><button id="next">Siguiente →</button><button id="close">Cerrar ×</button></div><img alt=""></dialog>
+<dialog id="cinema" aria-labelledby="filmName"><div class="bar"><strong id="filmName"></strong><button id="stop">Cerrar ×</button></div><video controls playsinline preload="none"></video><div class="cinemaFoot"><small>Valknut94 / VirtualDJ</small><a href="https://www.facebook.com/profile.php?id=61596596374571" target="_blank" rel="noopener noreferrer">Consultar en Facebook ↗</a></div><p id="error" hidden>El video no se pudo cargar. <a>Abrir video</a></p></dialog>
 <script>
 const all=[...document.querySelectorAll('article')],filters=[...document.querySelectorAll('.filters button')],dlg=document.querySelector('dialog'),photo=dlg.querySelector('img');
 let visible=all,index=0;
@@ -36,7 +66,28 @@ function show(i){
  document.querySelector('#titulo').textContent=current.querySelector('h3').textContent;
  if(!dlg.open)dlg.showModal();
 }
-all.forEach(a=>a.querySelectorAll('button').forEach(b=>b.onclick=()=>show(visible.indexOf(a))));
+const cinema=document.getElementById('cinema'),video=cinema.querySelector('video'),err=document.getElementById('error');
+function watch(a){
+ const promo=a.dataset.film==='legacy-classic';
+ const name=promo?'Legacy Pro + Classic · 2×1':a.querySelector('h3').textContent;
+ cinema.classList.toggle('portrait',promo);
+ document.getElementById('filmName').textContent=name;
+ video.setAttribute('aria-label',name);
+ err.hidden=true;
+ video.src='films/'+a.dataset.film+'.mp4';
+ err.querySelector('a').href=video.src;
+ cinema.showModal();
+ video.play().catch(()=>{if(video.error)err.hidden=false});
+}
+video.onerror=()=>{if(cinema.open)err.hidden=false};
+cinema.onclose=()=>{video.pause();video.removeAttribute('src');video.load()};
+document.getElementById('stop').onclick=()=>cinema.close();
+document.getElementById('promo').onclick=()=>watch(all[0]);
+for(const modal of [dlg,cinema])modal.onclick=e=>{if(e.target===modal)modal.close()};
+all.forEach(a=>{
+ a.querySelector('.view').onclick=()=>show(visible.indexOf(a));
+ a.querySelectorAll('.shot,.play').forEach(b=>b.onclick=()=>watch(a));
+});
 filters.forEach(b=>b.onclick=()=>select(b));select(filters[0]);
 document.querySelector('#close').onclick=()=>dlg.close();
 document.querySelector('#prev').onclick=()=>show(index-1);
